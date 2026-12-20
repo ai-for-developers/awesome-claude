@@ -164,6 +164,7 @@ message = client.messages.create(
 - **[mcp-server-kubernetes](https://github.com/manusa/kubernetes-mcp-server)** — Kubernetes cluster management through Claude.
 - **[mcp-atlas-docs](https://github.com/mongodb-developer/mongodb-mcp-server)** — Official MongoDB MCP. Query Atlas clusters and manage collections.
 - **[mcp-server-raycast](https://developers.raycast.com)** — Connect Claude Code to your entire Raycast extension ecosystem.
+- **[remynd-mcp](https://github.com/move37-com/remynd-mcp)** — Connects Claude Code and other MCP clients to local screen history captured by the ReMynd desktop app. MIT-licensed.
 
 ### Building an MCP Server
 
