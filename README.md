@@ -262,6 +262,7 @@ Provide a revised version if improvements are needed.
 - **[Priompt](https://github.com/anysphere/priompt)** `★ 2.1k` — JSX-based prompt templating with priority-based token allocation.
 - **[LMQL](https://lmql.ai)** — Query language for LLMs. Constrained decoding, typed outputs, and scripted interactions with Claude.
 - **[Outlines](https://github.com/outlines-dev/outlines)** `★ 11.3k` — Structured generation with regex, JSON Schema, and grammar constraints.
+- **[Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver)** — Compress prompts, logs, and JSON locally with a zero-dependency Rust CLI to estimate tokens and extend Claude usage limits.
 
 ---
 
