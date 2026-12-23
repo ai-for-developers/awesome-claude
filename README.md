@@ -164,6 +164,7 @@ message = client.messages.create(
 - **[mcp-server-kubernetes](https://github.com/manusa/kubernetes-mcp-server)** — Kubernetes cluster management through Claude.
 - **[mcp-atlas-docs](https://github.com/mongodb-developer/mongodb-mcp-server)** — Official MongoDB MCP. Query Atlas clusters and manage collections.
 - **[mcp-server-raycast](https://developers.raycast.com)** — Connect Claude Code to your entire Raycast extension ecosystem.
+- **[Sprites Ads MCP](https://github.com/sprites-ai/ads-mcp-servers)** — Hosted remote MCP server for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads, GA4 and Shopify; every change is approved by you.
 
 ### Building an MCP Server
 
