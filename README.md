@@ -125,6 +125,7 @@ message = client.messages.create(
 ### Observability & Evaluation
 
 - **[LangSmith](https://smith.langchain.com)** — Trace Claude API calls, visualize chains, run evals, monitor production apps.
+- **[ai-panel](https://github.com/ai-dashboad/ai-panel)** — Provides a self-hosted, Anthropic-compatible AI API gateway with upstream key-pool failover, rate limits, and prepaid usage billing.
 - **[Braintrust](https://braintrustdata.com)** — Eval platform with dataset management, scoring, and regression tracking for Claude.
 - **[PromptLayer](https://promptlayer.com)** — Prompt versioning, A/B testing, and analytics for Claude API calls.
 - **[Helicone](https://helicone.ai)** — Open-source LLM observability. One-line Claude proxy with logging, caching, and rate limiting.
