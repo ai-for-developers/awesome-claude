@@ -164,6 +164,7 @@ message = client.messages.create(
 - **[mcp-server-kubernetes](https://github.com/manusa/kubernetes-mcp-server)** — Kubernetes cluster management through Claude.
 - **[mcp-atlas-docs](https://github.com/mongodb-developer/mongodb-mcp-server)** — Official MongoDB MCP. Query Atlas clusters and manage collections.
 - **[mcp-server-raycast](https://developers.raycast.com)** — Connect Claude Code to your entire Raycast extension ecosystem.
+- **[duomika-mcp](https://github.com/shijie617/duomika-mcp)** `[NEW]` — Publish, QA-check, and hot-patch single-file ad-free HTML5 games and web toys directly from Claude Code via Streamable HTTP Remote MCP (`https://duomika.com/api/mcp`, MIT).
 
 ### Building an MCP Server
 
